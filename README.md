@@ -81,9 +81,8 @@ MedScope AI нь эмч нарт зориулсан **AI туслах оношл
 
 ## 🌍 Author
 
-Leo  
+Ulsbold  
 Medical IT Engineering Student – Mongolia 🇲🇳  
-Future Medical AI Engineer – Germany 🇩🇪  
 
 ---
 
