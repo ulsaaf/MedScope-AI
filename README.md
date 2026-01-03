@@ -82,7 +82,7 @@ MedScope AI нь эмч нарт зориулсан **AI туслах оношл
 ## 🌍 Author
 
 Ulsbold  
-Medical IT Engineering Student – Mongolia 🇲🇳  
+Medical IT Engineer – Mongolia 🇲🇳  
 
 ---
 
